@@ -1,0 +1,186 @@
+/* root */
+.home-root {
+  padding: 30px;
+  font-family: 'Inter', sans-serif;
+  background: #f5f7fa;
+  color: #0d1b19;
+}
+
+/* header */
+.home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.greeting {
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.sub-text {
+  margin-top: 4px;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+/* appointment button */
+.appointment-btn {
+  background: #0dcf9b;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-weight: 600;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 4px 12px #0dcf9b50;
+}
+
+/* stats boxes */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.stat-box {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0px 4px 12px #00000010;
+}
+
+.stat-title {
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.stat-number {
+  margin-top: 10px;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+/* main grid */
+.main-grid {
+  margin-top: 45px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+/* appointments section */
+.section-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.appointments-list {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+}
+
+.appointment-item {
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.appointment-item:hover {
+  background: #f8fafc;
+}
+
+/* left side */
+.appt-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.appt-name {
+  font-weight: 600;
+}
+
+.appt-type {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* right side */
+.appt-right {
+  text-align: right;
+}
+
+.appt-time {
+  font-weight: 600;
+}
+
+.confirmed {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.pending {
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+/* Quick links section */
+.quick-links {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.quick-item {
+  background: #ffffff;
+  border: 1px solid #eef2f3;
+  border-radius: 16px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  box-shadow: 0 2px 8px #00000008;
+}
+
+.quick-item:hover {
+  transform: translateY(-3px);
+  border-color: #0dcf9b;
+  box-shadow: 0 8px 22px #0dcf9b30;
+}
+
+.quick-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-style {
+  font-size: 30px !important;
+}
+
+.quick-label {
+  font-size: 17px;
+  font-weight: 600;
+}
