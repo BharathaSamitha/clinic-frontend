@@ -14,7 +14,7 @@ export default function Home() {
       {/* Header */}
       <header className="home-header">
         <div>
-          <h2 className="greeting">{greeting}, Dr. Smith</h2>
+          <h2 className="greeting">{greeting}, Dr. Smitha</h2>
           <p className="sub-text">
             Here is a summary of your clinic's activity today.
           </p>
