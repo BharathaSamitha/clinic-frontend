@@ -5,6 +5,7 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home"; // Import your Home page
 import ManageAppointments from "./pages/ManageAppointments";
 import ClinicSettings from "./pages/ClinicSettings";
+import Login from "./pages/Login";  
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/ManageAppointments" element={<ManageAppointments />} />
         <Route path="/ClinicSettings" element={<ClinicSettings />} />
+        <Route path="/Login" element={<Login />} />
       </Routes>
       <Footer />
     </Router>
